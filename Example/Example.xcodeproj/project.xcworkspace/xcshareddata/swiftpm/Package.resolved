@@ -6,8 +6,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/Banuba/BanubaARCloudSDK-IOS",
       "state" : {
-        "revision" : "d96c19021a1ab372fba01e137e2010ee067995c5",
-        "version" : "1.54.3"
+        "revision" : "92b1171e3ba8fe40088ac5596eb2cfeb01c34ab8",
+        "version" : "1.55.2"
       }
     },
     {
@@ -15,8 +15,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/Banuba/BanubaAudioBrowserSDK-iOS",
       "state" : {
-        "revision" : "0fdb060392252abe31245ef23d8fd3fc29f91c01",
-        "version" : "1.54.3"
+        "revision" : "ec4cdb01b13e7bbb446b12738588da5aa8d8029f",
+        "version" : "1.55.2"
       }
     },
     {
@@ -33,8 +33,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/Banuba/BanubaLicenseServicingSDK.git",
       "state" : {
-        "revision" : "a479375fe672acee5246db5fd29c5269cb5d81c9",
-        "version" : "1.54.3"
+        "revision" : "82be3849620a311134160c4590a3e50dacd1e190",
+        "version" : "1.55.2"
       }
     },
     {
@@ -42,8 +42,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/Banuba/BanubaPhotoEditorSDK-iOS.git",
       "state" : {
-        "revision" : "f937d47cbf4df32457949dac4fd64ea1df20ba10",
-        "version" : "1.4.3"
+        "revision" : "662688c5b9147c2786dd1ead03c6f5b16b49af64",
+        "version" : "1.4.4"
       }
     },
     {
@@ -51,8 +51,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/Banuba/BanubaSDK-iOS",
       "state" : {
-        "revision" : "fcc329904a07196e0aa7449c367e65490e72ce8f",
-        "version" : "1.54.3"
+        "revision" : "c408453774299c5147bf5956a9e0870d5fd6ac4d",
+        "version" : "1.55.2"
       }
     },
     {
@@ -60,8 +60,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/Banuba/BanubaSDKSimple-IOS",
       "state" : {
-        "revision" : "a62613a9bc62c446a2ff71281dd4615a9edb54b6",
-        "version" : "1.54.3"
+        "revision" : "39ec1589490ea35cb486dabd4d88af29cd732248",
+        "version" : "1.55.2"
       }
     },
     {
@@ -69,8 +69,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/Banuba/BanubaUtilities-iOS.git",
       "state" : {
-        "revision" : "e527e2e1bd486686d002d8b262eb41bd08d248f9",
-        "version" : "1.54.3"
+        "revision" : "4fb3a0265e003a17e7d448309b1bea7d9225ed3b",
+        "version" : "1.55.2"
       }
     },
     {
@@ -78,8 +78,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/Banuba/BanubaVideoEditorCore-iOS.git",
       "state" : {
-        "revision" : "6be91fad31ddc9b6a5fae60f496aa6100a6ac702",
-        "version" : "1.54.3"
+        "revision" : "71d19f14669cac5b09b468e83eac14b2698b441b",
+        "version" : "1.55.2"
       }
     },
     {
@@ -87,8 +87,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/Banuba/BanubaVideoEditorSDK-iOS.git",
       "state" : {
-        "revision" : "db6f2394471614f972e1424c79cbb2bb3b2a174e",
-        "version" : "1.54.3"
+        "revision" : "70c8ed2c958f94245e53fb5ab4177b129e4ea37e",
+        "version" : "1.55.2"
       }
     },
     {
