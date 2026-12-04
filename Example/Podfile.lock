@@ -1,16 +1,16 @@
 PODS:
-  - BanubaARCloudSDK (1.55.1):
-    - BanubaUtilities (= 1.55.1)
-  - BanubaAudioBrowserSDK (1.55.1):
-    - BanubaLicenseServicingSDK (= 1.55.1)
-    - BanubaUtilities (= 1.55.1)
+  - BanubaARCloudSDK (1.55.2):
+    - BanubaUtilities (= 1.55.2)
+  - BanubaAudioBrowserSDK (1.55.2):
+    - BanubaLicenseServicingSDK (= 1.55.2)
+    - BanubaUtilities (= 1.55.2)
   - BanubaDesignSystem (1.0.4)
-  - BanubaGenAIVideos (1.55.1):
+  - BanubaGenAIVideos (1.55.2):
     - BanubaDesignSystem (>= 1.0.4)
-    - BanubaLicenseServicingSDK (= 1.55.1)
-    - BanubaUtilities (= 1.55.1)
-    - BanubaVideoEditorCore (= 1.55.1)
-  - BanubaLicenseServicingSDK (1.55.1):
+    - BanubaLicenseServicingSDK (= 1.55.2)
+    - BanubaUtilities (= 1.55.2)
+    - BanubaVideoEditorCore (= 1.55.2)
+  - BanubaLicenseServicingSDK (1.55.2):
     - BNBLicenseUtils (>= 1.53.1)
   - BanubaPhotoEditorSDK (1.4.4):
     - BanubaDesignSystem (>= 1.0.4)
@@ -26,9 +26,9 @@ PODS:
     - BNBSdkApi (~> 1.17.5)
     - BNBSdkCore (~> 1.17.5)
     - BNBSkin (~> 1.17.5)
-  - BanubaSDK (1.55.1):
-    - BanubaUtilities (= 1.55.1)
-    - BanubaVideoEditorCore (= 1.55.1)
+  - BanubaSDK (1.55.2):
+    - BanubaUtilities (= 1.55.2)
+    - BanubaVideoEditorCore (= 1.55.2)
     - BNBBackground (~> 1.17.2)
     - BNBEffectPlayer (~> 1.17.2)
     - BNBEyes (~> 1.17.2)
@@ -38,19 +38,19 @@ PODS:
     - BNBSdkApi (~> 1.17.2)
     - BNBSdkCore (~> 1.17.2)
     - BNBSkin (~> 1.17.2)
-  - BanubaSDKSimple (1.55.1):
-    - BanubaUtilities (= 1.55.1)
-    - BanubaVideoEditorCore (= 1.55.1)
-  - BanubaUtilities (1.55.1):
+  - BanubaSDKSimple (1.55.2):
+    - BanubaUtilities (= 1.55.2)
+    - BanubaVideoEditorCore (= 1.55.2)
+  - BanubaUtilities (1.55.2):
     - BanubaDesignSystem (>= 1.0.4)
-  - BanubaVideoEditorCore (1.55.1):
-    - BanubaLicenseServicingSDK (= 1.55.1)
-    - BanubaUtilities (= 1.55.1)
-  - BanubaVideoEditorSDK (1.55.1):
+  - BanubaVideoEditorCore (1.55.2):
+    - BanubaLicenseServicingSDK (= 1.55.2)
+    - BanubaUtilities (= 1.55.2)
+  - BanubaVideoEditorSDK (1.55.2):
     - BanubaDesignSystem (>= 1.0.4)
-    - BanubaLicenseServicingSDK (= 1.55.1)
-    - BanubaUtilities (= 1.55.1)
-    - BanubaVideoEditorCore (= 1.55.1)
+    - BanubaLicenseServicingSDK (= 1.55.2)
+    - BanubaUtilities (= 1.55.2)
+    - BanubaVideoEditorCore (= 1.55.2)
   - BNBBackground (1.17.7):
     - BNBEffectPlayer (= 1.17.7)
     - BNBScripting (= 1.17.7)
@@ -93,13 +93,13 @@ PODS:
   - BSImagePicker (3.3.3)
 
 DEPENDENCIES:
-  - BanubaARCloudSDK (= 1.55.1)
-  - BanubaAudioBrowserSDK (= 1.55.1)
-  - BanubaGenAIVideos (= 1.55.1)
+  - BanubaARCloudSDK (= 1.55.2)
+  - BanubaAudioBrowserSDK (= 1.55.2)
+  - BanubaGenAIVideos (= 1.55.2)
   - BanubaPhotoEditorSDK (= 1.4.4)
-  - BanubaSDK (= 1.55.1)
-  - BanubaSDKSimple (= 1.55.1)
-  - BanubaVideoEditorSDK (= 1.55.1)
+  - BanubaSDK (= 1.55.2)
+  - BanubaSDKSimple (= 1.55.2)
+  - BanubaVideoEditorSDK (= 1.55.2)
   - BSImagePicker
 
 SPEC REPOS:
@@ -132,17 +132,17 @@ SPEC REPOS:
     - BSImagePicker
 
 SPEC CHECKSUMS:
-  BanubaARCloudSDK: 0814e1f9ca12b3eea30f9eea57db7dd3ee494185
-  BanubaAudioBrowserSDK: 89f2a71df20abeb016f41b5c45aaa16591565ccf
+  BanubaARCloudSDK: 48530175a6f9e78a72f98b86825c537614ab8176
+  BanubaAudioBrowserSDK: b8398201e861c60a7c7ab0a505b8ced096e233b4
   BanubaDesignSystem: c692ae0101dfcf681660ce1f26d8a380d01887a2
-  BanubaGenAIVideos: 95c66a76302576e7097b2230cb2ed2bc2eedbee8
-  BanubaLicenseServicingSDK: 90547d1f1a2675a6ba221a337b863e3395114200
+  BanubaGenAIVideos: d9009aea8228ee9193b6ae9abed3bb0a9be5dc96
+  BanubaLicenseServicingSDK: abd9e4d5286af716c863641b4fd7762994b8eaaf
   BanubaPhotoEditorSDK: 77a9e7352931bd980573874a876c35b9f6455d13
-  BanubaSDK: e4a16b415a0f92192937ec7152c77f847c63723f
-  BanubaSDKSimple: e3fcc6dee07359afe0ae35ccfc9f3c4c39127c6b
-  BanubaUtilities: 82efec762e84cc0abbffc27e5d573d197186ffc1
-  BanubaVideoEditorCore: 622ad0dee74ee8284b6c91ed71d4d4b6673e3812
-  BanubaVideoEditorSDK: c6bb22208793443ed4d1455c0712539a1e7692b7
+  BanubaSDK: 26f456e97ac850f57e4749c07a7a9b7ae6f42c55
+  BanubaSDKSimple: 8117068e47928403bebc01bdec17491846fe5386
+  BanubaUtilities: 586a579e80a25ecb8d65f8797151ecf6e39b27a2
+  BanubaVideoEditorCore: 55bd12e6b826babba1653d40632edee170669930
+  BanubaVideoEditorSDK: 555dc62b6284dd0b08df1f0e6058781dd1359531
   BNBBackground: 1a20f411b5bbd59ad754d6cc47fb1486bae7651a
   BNBEffectPlayer: 1c9ba42c55d31989b82e445d8c1b6b0bf33d5652
   BNBEyes: 7f1d309b15b8f999eea1e0211b2fa6c22aa57640
@@ -157,6 +157,6 @@ SPEC CHECKSUMS:
   BNBSkin: 4a1ea3741a257c098d776cbfd6e879e9adbd14ef
   BSImagePicker: 57900b323f951711608acaf97d52e9183530cb6d
 
-PODFILE CHECKSUM: 539dd11cafb038936f046326e6c337b4472f0491
+PODFILE CHECKSUM: 0ca7a8b3a853da4ca0baafb79146d193013d4983
 
 COCOAPODS: 1.17.0
